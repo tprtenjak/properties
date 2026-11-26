@@ -11,8 +11,8 @@ import numpy
 from pyscf import gto, scf
 from pyscf.prop import nmr
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import rhf_dmpt_ao                                   # noqa: E402
-import rhf_dmpt_mo                                   # noqa: E402
+from pyscf.prop.nmr import rhf_dmpt_ao                                   # noqa: E402
+from pyscf.prop.nmr import rhf_dmpt_mo                                   # noqa: E402
 
 TOL = 1e-11                                          # Krylov tolerance, reference and DMPT
 
